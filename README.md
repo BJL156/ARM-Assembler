@@ -23,7 +23,7 @@ Converts the tokens into a dynamic array of statements and builds a `Program` wh
 Converts parsed AArch64 instructions into their corresponding machine-code encodings. It handles 32 and 64 bit encodings.
 
 ### ELF Builder
-Combines the encoded machine code and data with the required ELF64 headers to produce a Linux AArch64 ELF64.
+Combines the encoded machine code and data with the required ELF64 headers to produce a Linux AArch64 ELF64 which can be ran on either an emulator or real hardware.
 
 ## Build
 > [!NOTE]
