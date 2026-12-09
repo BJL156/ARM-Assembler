@@ -4,7 +4,7 @@
 [![Architecture](https://img.shields.io/badge/target-AArch64-red.svg)](https://developer.arm.com/Architectures/AArch64)
 [![Instructions](https://img.shields.io/badge/instructions-37-success.svg)](#Supported-Instructions)
 
-A lightweight, zero-dependency AArch64 assembler written from scratch in C. Produces Linux AArch64 ELF64 executables that have been tested on physical Raspberry Pi hardware and under QEMU emulation.
+A lightweight, zero-dependency AArch64 assembler written from scratch in C. Produces Linux AArch64 ELF64 executables that have been tested on physical Raspberry Pi hardware running Raspberry Pi OS and under QEMU emulation.
 
 This is the next stage of my AArch64 toolchain. It builds on my last project: [CPU Simulator](https://github.com/BJL156/CPU-Simulator) by targeting a real ISA. While laying the foundation for my next project: [ARM C Compiler](https://github.com/BJL156/ARM-C-Compiler).
 
