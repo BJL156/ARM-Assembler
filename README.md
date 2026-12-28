@@ -27,7 +27,7 @@ Combines the encoded machine code and data with the required ELF64 headers to pr
 
 ## Build
 > [!NOTE]
-> **Needs to be built on Linux. For Windows, use WSL.**
+> **Requires Linux (or WSL on Windows) with CMake and a C compiler.**
 
 Clone the repository and change into its directory:
 ```bash
